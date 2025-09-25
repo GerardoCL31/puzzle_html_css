@@ -45,3 +45,20 @@
     margin-left: 100px;
     position: absolute;
 }
+
+.sexta{
+    background-color: rgb(225, 243, 147);
+    width: 100px;
+    height: 50px;
+    margin-top: 50px;
+    margin-left: 200px;
+    position: absolute;
+}
+
+.septima{
+    background-color: rgb(6, 85, 154);
+    width: 300px;
+    height: 200px;
+    margin-top: 100px;
+    position: absolute;
+}
